@@ -1,3 +1,3 @@
-# SwingX Wiki
+# Introduction
 
 Welcome to the swingx wiki!
